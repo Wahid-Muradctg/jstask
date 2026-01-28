@@ -1,0 +1,172 @@
+:root {
+    --bg-color: #f5f1f1;
+    --text-color: #040a3d;
+}
+
+.dark {
+    --bg-color: #040a3d;
+    --text-color: #f5f1f1;
+    transition: 0.3s linear;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    height: 100vh;
+    width: 100vw;
+}
+
+.menu-btn {
+    font-size: 48px;
+    border: none;
+    padding: 20px 50px;
+    background-color: transparent;
+    color: var(--text-color);
+    cursor: pointer;
+    transition: 0.4s linear;
+
+}
+
+.menu {
+    position: fixed;
+    width: 100%;
+    height: 100vh;
+    inset: 0;
+    z-index: 99;
+    opacity: 0;
+    visibility: hidden;
+    background-color: rgba(0, 0, 0, 0.45);
+    transition: 0.3s linear;
+}
+
+.active {
+    visibility: visible;
+    opacity: 1;
+}
+
+.menu .menu-contant {
+    width: 300px;
+    height: 100vh;
+    background-color: #fff;
+    list-style: none;
+    padding: 100px 0;
+    position: relative;
+    transform: translateX(-100%);
+    transition: 0.35s linear;
+    position: relative;
+}
+
+.menu.active .menu-contant {
+    transform: translateX(0%);
+}
+
+.menu.active .menu-contant .close-btn {
+    position: absolute;
+    top: 60px;
+    right: 20px;
+    border: none;
+    background: #000;
+    color: #fff;
+    font-size: 32px;
+    cursor: pointer;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: 0.3s linear;
+    border: 3px solid transparent;
+
+    &:hover {
+        color: red;
+        background-color: #fff;
+        border: 3px solid red;
+    }
+
+}
+
+.mode-toggler {
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+    gap: 40px;
+
+    & h1 {
+        color: var(--text-color);
+    }
+}
+
+.mode-btn {
+    width: 40px;
+    height: 40px;
+    font-size: 25px;
+    border: none;
+    overflow: hidden;
+    cursor: pointer;
+
+}
+
+.mode-btn span {
+    width: 40px;
+    height: 40px;
+    display: block;
+    line-height: 50px;
+    background-color: var(--text-color);
+    color: var(--bg-color);
+
+}
+
+.dark .mode-btn span.sun-btn {
+    margin-top: -40px;
+    transition: 0.4s linear;
+}
+
+.mode-btn span.sun-btn {
+    margin-top: 0;
+    transition: 0.4s linear;
+}
+
+.pasword-wraper {
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+
+    position: relative;
+
+
+}
+
+.pas-input {
+    width: 300px;
+    padding: 20px;
+    border: 2px solid var(--text-color);
+    background-color: transparent;
+    border-radius: 50px;
+    outline: none;
+    color: var(--text-color);
+    font-size: 24px;
+}
+
+.pas-input:focus {
+    border: 2px solid var(--text-color);
+}
+
+.pas-btn {
+    font-size: 32px;
+    color: var(--text-color);
+    background-color: transparent;
+    border: none;
+    position: absolute;
+   top: 20px;
+    right: 570px;
+    line-height: 16px;
+    transition: 0.4s linear;
+    cursor: pointer;
+}
